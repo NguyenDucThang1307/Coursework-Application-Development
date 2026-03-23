@@ -110,7 +110,7 @@ namespace EducationCentreSystem
 
         static void AddRecord()
         {
-            Console.WriteLine("\nChoose Role (1.Teacher| 2.Admin | 3.tudent): ");
+            Console.WriteLine("\nChoose Role (1.Teacher| 2.Admin | 3.Student): ");
             string choice = Console.ReadLine();
             Console.Write("Enter Name: "); string n = Console.ReadLine();
             Console.Write("Enter Telephone: "); string p = Console.ReadLine();
@@ -144,7 +144,7 @@ namespace EducationCentreSystem
 
         static void ViewByRole()
         {
-            Console.WriteLine("\nSelect Role to View (1.Teacher| 2.Admin | 3.tudent): ");
+            Console.WriteLine("\nSelect Role to View (1.Teacher| 2.Admin | 3.Student): ");
             string choice = Console.ReadLine();
             string roleToFind = "";
 
